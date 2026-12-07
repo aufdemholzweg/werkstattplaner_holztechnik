@@ -1,5 +1,22 @@
 Masterprompt für den Werkstattplaner mit ChatGPT
 
+Aussichten: 
+Empfohlene Weiterentwicklung
+Für den Werkstattplaner würde ich folgende Reihenfolge vorsehen:
+Version	Schwerpunkt
+1.3	Aktueller Entwicklungsstand
+1.4	Bemaßung, Gruppierung, Duplizieren und Sperren
+1.5	Individuelle Wandlängen und Überlagerungsprüfung
+1.6	Verkehrswege, Fluchtwege und Sicherheitsorganisation
+1.7	Absaugrohre und Versorgungsleitungen
+1.8	Erweiterte Maschinenbibliothek und Inventarliste
+2.0	Maßstäbliche Werkstattplanung und Fertigungsablaufplanung
+
+
+
+
+
+
 # Masterprompt – Werkstattplaner Holztechnik 1.3
 
 ## 1. Rolle und Auftrag
